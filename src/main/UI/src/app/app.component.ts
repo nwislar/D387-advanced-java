@@ -106,7 +106,6 @@ export interface Room{
   roomNumber:string;
   price:string;
   links:string;
-
 }
 export class ReserveRoomRequest {
   roomId:string;
