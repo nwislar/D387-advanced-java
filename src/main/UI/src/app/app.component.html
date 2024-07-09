@@ -16,12 +16,14 @@
       <div class="navbar">
         <div class="brand"><a href="/#welcome">Landon <span>Hotel</span></a></div>
         <ul>
-          <ng-container *ngIf="welcomeMessages">
-          <li
-            *ngFor="let item of welcomeMessages" style="color: white; text-align: center;">
-            {{item}}
-          </li>
-          </ng-container>
+          <div *ngIf="welcomeMessages; else elseBlock">
+          </div>
+          <ng-template #elseBlock>
+            <li
+              *ngFor="let item of welcomeMessages" style="color: white; text-align: center;">
+              {{item}}
+            </li>
+          </ng-template>
         </ul>
       </div><!-- navbar -->
     </nav>
@@ -35,6 +37,11 @@
 
       <div class="row">
         <div class=""col-12>
+          <h1>Join us for a live presentation at the Landon Hotel:</h1>
+          <li
+            *ngFor="let item of timeZones" style="color: white; text-align: center;">
+            {{item}}
+          </li>
           <div class="gallery">
             <img src="assets/images/intro_room.jpg" alt="Intro Gallery Room Sample Pictures">
             <img src="assets/images/intro_pool.jpg" alt="Intro Gallery Pool Sample Pictures">

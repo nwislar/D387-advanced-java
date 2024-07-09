@@ -28,6 +28,7 @@ export class AppComponent implements OnInit{
   currentCheckInVal!:string;
   currentCheckOutVal!:string;
   welcomeMessages!:string[];
+  timeZones!:string[]
 
     ngOnInit(){
       this.roomsearch= new FormGroup({
@@ -47,6 +48,9 @@ export class AppComponent implements OnInit{
     });
       this.getWelcomeMessage().subscribe(
         (data)=> {this.welcomeMessages = data;});
+
+      this.getTimeZones().subscribe(
+        (data)=> {this.timeZones = data;});
   }
 
     onSubmit({value,valid}:{value:Roomsearch,valid:boolean}){
@@ -88,6 +92,10 @@ export class AppComponent implements OnInit{
 
     getWelcomeMessage():Observable<string[]> {
     return this.httpClient.get<string[]>(this.baseURL + '/welcome');
+  }
+
+  getTimeZones():Observable<string[]> {
+    return this.httpClient.get<string[]>(this.baseURL + '/timezone');
   }
 }
 

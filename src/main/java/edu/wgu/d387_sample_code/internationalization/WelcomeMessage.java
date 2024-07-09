@@ -24,34 +24,4 @@ public List<String> getWelcomeMessage(){
      welcomeMessages.add(message);
      return welcomeMessages;
 }
-
-
-//    List<String> welcomeMessages = new ArrayList<>();
-    ExecutorService messageExecutor=newFixedThreadPool(2);
-//    public List<String> getWelcomeMessage() {
-//        Properties properties=new Properties();
-//        messageExecutor.execute(()-> {
-//            try {
-//                InputStream messageFR = new ClassPathResource("translation_fr_CA.properties").getInputStream();
-//                properties.load(messageFR);
-//                welcomeMessages.add(properties.getProperty("welcome"));
-//            } catch (Exception e) {
-//                e.printStackTrace();
-//            }
-//        });
-//        messageExecutor.execute(()-> {
-//            try {
-//                InputStream messageEN = new ClassPathResource("translation_en_US.properties").getInputStream();
-//                properties.load(messageEN);
-//                welcomeMessages.add(properties.getProperty("welcome"));
-//            } catch (Exception e) {
-//                e.printStackTrace();
-//            }
-//        });
-//        return welcomeMessages;
-//    }
-//    public void run(){
-//        getWelcomeMessage();
-//        System.out.println(welcomeMessages);
-//    }
 }
