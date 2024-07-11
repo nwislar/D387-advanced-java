@@ -26,7 +26,10 @@ public class WelcomeMessageController {
             WelcomeMessage messageFR = new WelcomeMessage("fr", "CA");
             messageFR.getWelcomeMessage();
     });
-
+if (WelcomeMessage.welcomeMessages.isEmpty()) {
     return ResponseEntity.ok(WelcomeMessage.welcomeMessages);
+}
+WelcomeMessage.welcomeMessages.clear();
+return ResponseEntity.ok(WelcomeMessage.welcomeMessages);
     }
 }
