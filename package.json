@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@angular-devkit/build-webpack": "^0.1801.0",
+    "@angular/cli": "^18.1.0",
+    "g": "^2.0.1"
+  }
+}
